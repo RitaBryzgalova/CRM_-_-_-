@@ -1,18 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "G:\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\",
+  "WorkspaceRootPath": "C:\\Users\\\u0420\u0438\u0442\u0430\\Desktop\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\main.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0420\u0438\u0442\u0430\\Desktop\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\main.py||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:main.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\design.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:design.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0420\u0438\u0442\u0430\\Desktop\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\lib.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:lib.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\lib.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:lib.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0420\u0438\u0442\u0430\\Desktop\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\design.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:design.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,25 +22,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "main.py",
-              "DocumentMoniker": "G:\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\main.py",
+              "DocumentMoniker": "C:\\Users\\\u0420\u0438\u0442\u0430\\Desktop\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\main.py",
               "RelativeDocumentMoniker": "main.py",
-              "ToolTip": "G:\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\main.py",
+              "ToolTip": "C:\\Users\\\u0420\u0438\u0442\u0430\\Desktop\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\main.py",
               "RelativeToolTip": "main.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADoAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
               "WhenOpened": "2026-11-30T18:40:04.435Z",
               "EditorCaption": "",
@@ -49,27 +45,35 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "design.py",
-              "DocumentMoniker": "G:\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\design.py",
-              "RelativeDocumentMoniker": "design.py",
-              "ToolTip": "G:\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\design.py",
-              "RelativeToolTip": "design.py",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFUAAAAUAAAAAAAAAA==",
+              "Title": "lib.py",
+              "DocumentMoniker": "C:\\Users\\\u0420\u0438\u0442\u0430\\Desktop\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\lib.py",
+              "RelativeDocumentMoniker": "lib.py",
+              "ToolTip": "C:\\Users\\\u0420\u0438\u0442\u0430\\Desktop\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\lib.py",
+              "RelativeToolTip": "lib.py",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAUwEsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-12-03T06:17:15.882Z",
+              "WhenOpened": "2026-11-30T16:47:30.738Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
-            },
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "lib.py",
-              "DocumentMoniker": "G:\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\lib.py",
-              "RelativeDocumentMoniker": "lib.py",
-              "ToolTip": "G:\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\lib.py",
-              "RelativeToolTip": "lib.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAACAAAAAAAAAA==",
+              "Title": "design.py",
+              "DocumentMoniker": "C:\\Users\\\u0420\u0438\u0442\u0430\\Desktop\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\design.py",
+              "RelativeDocumentMoniker": "design.py",
+              "ToolTip": "C:\\Users\\\u0420\u0438\u0442\u0430\\Desktop\\\u0440\u0435\u043C\u043E\u043D\u0442 \u0442\u0435\u0445\u043D\u0438\u043A\u0438\\design.py",
+              "RelativeToolTip": "design.py",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAGkAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-11-30T16:47:30.738Z",
+              "WhenOpened": "2026-12-03T06:17:15.882Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             }
           ]

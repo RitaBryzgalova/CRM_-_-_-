@@ -4,7 +4,7 @@ from tkinter import ttk
 root = tk.Tk()
 root.title('Мобилочка — Ремонт техники')
 root.geometry("950x550")
-root.iconbitmap('icon.png')
+
 
 # Контейнер, в котором переключаются все экраны
 container = tk.Frame(root)
@@ -108,6 +108,22 @@ btn_cp_save = ttk.Button(f_cp_btns, text="Готово")
 btn_cp_save.pack(side="left", padx=10)
 
 
+#Подтвержение смены пароля
+frame_changes_password_ok = make_screen()
+ttk.Label(frame_changes_password_ok, text="Подтверждение смены пароля", font=("Segoe UI", 18, "bold")).pack(pady=30)
+btn_frame_confirmation_order = ttk.Button(frame_changes_password_ok, text="Готово", width=22)
+btn_frame_confirmation_order.pack(pady=15)
+btn_settings_back = ttk.Button(frame_changes_password_ok, text="Назад")
+btn_settings_back.pack(pady=20)
+
+
+
+#Ошибка подтверждение пароля
+frame_changes_password_no = make_screen()
+ttk.Label(frame_changes_password_no, text="Направильно введены данные", font=("Segoe UI", 18, "bold")).pack(pady=30)
+btn_settings_back = ttk.Button(frame_changes_password_no, text="Назад")
+btn_settings_back.pack(pady=10)
+
 # --- 5. Создание заявки ---
 frame_create = make_screen()
 top_cr = ttk.Frame(frame_create)
@@ -147,6 +163,13 @@ entry_cr_issue = cr_entries["Краткое описание проблемы:"]
 btn_create_submit = ttk.Button(frame_create, text="Создать заявку", width=35)
 btn_create_submit.pack(pady=15)
 
+# Подтверждение создания заявки
+frame_confirmation_order = make_screen()
+ttk.Label(frame_confirmation_order, text="Подтверждение создания заявки", font=("Segoe UI", 18, "bold")).pack(pady=30)
+btn_frame_confirmation_order = ttk.Button(frame_confirmation_order, text="Заявка создана", width=22)
+btn_frame_confirmation_order.pack(pady=15)
+btn_settings_back = ttk.Button(frame_confirmation_order, text="Назад")
+btn_settings_back.pack(pady=20)
 
 # --- Вспомогательный конструктор таблиц для Базы и Архива ---
 CRITERIA = ["id", "ФИО", "телефон", "Дата", "тип устройства", "модель", "проблема", "статус", "Эл почта"]

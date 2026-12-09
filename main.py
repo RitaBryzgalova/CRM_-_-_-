@@ -36,15 +36,31 @@ design.btn_goto_create.config(command=show_new_order)
 
 def order_to_bd():
     ''' Отправка заявки в бд '''
-    pass
+    if lib.correct_data():
+        design.btn_create_submit.config(command=lib.add_order)
+        design.show_frame(design.frame_confirmation_order)
+
+design.btn_create_submit.config(command=order_to_bd)
+
 
 def job_to_order():
     ''' Работа с заявками '''
-    design.show_frame(design.f_cr)
+    design.show_frame(design.frame_bd)
 design.btn_goto_db.config(command=job_to_order)
 
+
+
 def new_password():
+    ''' Смена пароля '''
     design.show_frame(design.frame_change_pass)
-design.btn_goto_change_pass.config(command=new_password)
+    design.btn_cp_save.config(command=lib.changes_password)
+design.btn_goto_change_pass.config(command=new_password)#вызов функуии смены пароля
+
+
+
+def return_to_change_password():
+    ''' Возврат к изменению пароля из окна ошибки неправильно введенных данных '''
+    design.show_frame(design.frame_change_pass)
+design.btn_settings_back.config(command=return_to_change_password)
 
 design.root.mainloop()
